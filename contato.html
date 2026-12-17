@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fale com a Nexen pelo WhatsApp. Soluções em Tecnologia - Consultoria, Serviços Digitais, Redes, CFTV, Telefonia e Automação.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contato - Nexen">
+  <meta property="og:description" content="Fale conosco diretamente pelo WhatsApp.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Contato | Nexen - Soluções em Tecnologia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <style>
+    /* ===== CONTATO ===== */
+    .contact-hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 120px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-hero .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      z-index: 2;
+    }
+    .contact-hero-content {
+      max-width: 720px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .contact-hero h1 {
+      margin-bottom: var(--space-4);
+    }
+    .contact-title-logo {
+      display: inline-block;
+      height: 0.8em;
+      width: auto;
+      vertical-align: middle;
+      margin-left: 0.12em;
+    }
+    .contact-hero p {
+      font-size: var(--text-lg);
+      color: var(--color-text-secondary);
+      margin-bottom: var(--space-10);
+      max-width: 560px;
+    }
+
+    /* ===== BOTÃO 3D WHATSAPP ===== */
+    .wa3d-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 900px;
+      margin-top: var(--space-4);
+    }
+    .wa3d-wrap::before {
+      content: '';
+      position: absolute;
+      width: 120%;
+      height: 120%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(227, 24, 55, 0.32) 0%, transparent 65%);
+      filter: blur(18px);
+      z-index: 0;
+      animation: wa3dGlow 3s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes wa3dGlow {
+      0%, 100% { transform: scale(1); opacity: 0.75; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+
+    .wa3d-btn {
+      --rx: 0deg;
+      --ry: 0deg;
+      --tz: 0px;
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-4);
+      padding: 24px 44px;
+      border-radius: 24px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(1.1rem, 2.4vw, 1.45rem);
+      letter-spacing: 0.01em;
+      color: #ffffff;
+      text-decoration: none;
+      background: linear-gradient(145deg, #ff5a6e 0%, #e31837 35%, #b3122b 72%, #7a0c1d 100%);
+      transform: rotateX(var(--rx)) rotateY(var(--ry)) translateZ(var(--tz));
+      transform-style: preserve-3d;
+      transition: transform 0.18s ease-out, box-shadow 0.25s ease;
+      box-shadow:
+        0 6px 0 #8a1023,
+        0 12px 0 #690c1b,
+        0 18px 0 #480812,
+        0 30px 45px rgba(0, 0, 0, 0.6),
+        0 0 55px rgba(227, 24, 55, 0.6),
+        inset 0 2px 0 rgba(255, 255, 255, 0.55),
+        inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .wa3d-btn::before {
+      content: '';
+      position: absolute;
+      inset: 3px;
+      border-radius: 21px;
+      background: linear-gradient(125deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.08) 38%, transparent 55%);
+      pointer-events: none;
+    }
+    .wa3d-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      pointer-events: none;
+    }
+    .wa3d-btn:hover {
+      --tz: 14px;
+      box-shadow:
+        0 10px 0 #8a1023,
+        0 20px 0 #690c1b,
+        0 30px 0 #480812,
+        0 42px 60px rgba(0, 0, 0, 0.65),
+        0 0 80px rgba(227, 24, 55, 0.8),
+        inset 0 2px 0 rgba(255, 255, 255, 0.65),
+        inset 0 -5px 10px rgba(0, 0, 0, 0.3);
+    }
+    .wa3d-btn:active {
+      --tz: 2px;
+      box-shadow:
+        0 3px 0 #8a1023,
+        0 7px 0 #690c1b,
+        0 10px 0 #480812,
+        0 16px 25px rgba(0, 0, 0, 0.55),
+        0 0 40px rgba(227, 24, 55, 0.55),
+        inset 0 2px 0 rgba(255, 255, 255, 0.5);
+    }
+    .wa3d-btn:focus-visible {
+      outline: 3px solid #ffffff;
+      outline-offset: 6px;
+    }
+    .wa3d-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.3));
+      transition: transform 0.3s ease;
+    }
+    .wa3d-btn:hover .wa3d-icon {
+      transform: scale(1.12) rotate(-8deg);
+    }
+    .wa3d-label {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.12;
+      text-align: left;
+    }
+    .wa3d-label small {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.88;
+      margin-bottom: 3px;
+    }
+    .wa3d-arrow {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+    .wa3d-btn:hover .wa3d-arrow {
+      transform: translateX(5px);
+    }
+    .wa3d-hint {
+      margin-top: var(--space-10);
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    @media (max-width: 560px) {
+      .contact-hero { padding-top: 110px; }
+      .wa3d-btn {
+        padding: 20px 26px;
+        gap: var(--space-3);
+        border-radius: 20px;
+      }
+      .wa3d-btn::before { border-radius: 17px; }
+      .wa3d-btn::after { border-radius: 20px; }
+      .wa3d-icon { width: 34px; height: 34px; }
+      .wa3d-label small { font-size: 0.62rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wa3d-wrap::before { animation: none; }
+      .wa3d-btn { transition: none; }
+    }
+  </style>
+</head>
+<body data-page="contato">
+  <!-- Header -->
+  <header class="header" id="header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Nexen - Página inicial">
+        <img src="assets/logo-nexen.png" alt="Nexen" class="logo-img" width="171" height="28">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-page="home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Início</span></a></li>
+          <li><a href="portfolio.html" class="nav-link" data-page="portfolio"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg><span>Projetos</span></a></li>
+          <li><a href="contato.html" class="nav-link active" data-page="contato"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Contato</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-mobile">
+        <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Menu mobile">
+      <ul class="nav-list flex-col">
+        <li><a href="index.html" class="nav-link" data-page="home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Início</span></a></li>
+        <li><a href="portfolio.html" class="nav-link" data-page="portfolio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg><span>Projetos</span></a></li>
+        <li><a href="contato.html" class="nav-link active" data-page="contato"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Contato</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <!-- CONTACT HERO -->
+    <section class="contact-hero" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-hero-content">
+          <div class="hero-badge animate-fade-up">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>Soluções em Tecnologia</span>
+          </div>
+          <h1 id="contact-title" class="hero-title animate-fade-up delay-1">Fale com a <img src="assets/logo-nexen.png" alt="Nexen" class="contact-title-logo"></h1>
+          <p class="hero-description animate-fade-up delay-2">
+            Atendimento rápido e direto pelo WhatsApp. Clique no botão abaixo para iniciar uma conversa com nossa equipe.
+          </p>
+
+          <div class="wa3d-wrap animate-fade-up delay-3">
+            <a id="wa3d-btn"
+               class="wa3d-btn"
+               href="https://wa.me/551131643121?text=Ol%C3%A1!%20Quero%20falar%20com%20a%20Nexen."
+               target="_blank"
+               rel="noopener"
+               aria-label="Falar com a Nexen pelo WhatsApp">
+              <svg class="wa3d-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span class="wa3d-label">
+                <small>Atendimento direto</small>
+                Falar no WhatsApp
+              </span>
+              <svg class="wa3d-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+          </div>
+
+          <p class="wa3d-hint">Resposta rápida pelo WhatsApp</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo logo" aria-label="Nexen - Página inicial">
+            <img src="assets/logo-nexen.png" alt="Nexen" class="logo-img logo-img-footer" width="208" height="34">
+          </a>
+          <p class="footer-tagline">Soluções em Tecnologia — Consultoria, Serviços Digitais, Redes, CFTV, Telefonia e Automação.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61572087295297" class="social-link" target="_blank" rel="noopener" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://wa.me/551131643121" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+          </div>
+        </div>
+
+        <nav aria-label="Empresa">
+          <h3 class="footer-title">Empresa</h3>
+          <ul class="footer-links">
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="portfolio.html">Projetos Realizados</a></li>
+            <li><a href="contato.html">Fale Conosco</a></li>
+            <li><a href="#">Trabalhe Conosco</a></li>
+            <li><a href="#">Parceiros</a></li>
+          </ul>
+        </nav>
+
+        <address class="footer-contact" aria-label="Contato">
+          <h3 class="footer-title">Fale conosco</h3>
+          <ul>
+            <li class="contact-item whatsapp-direct">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#25D366" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <a href="https://wa.me/551131643121?text=Olá! Quero falar com a Nexen." style="color: var(--color-text-primary); text-decoration: none; font-weight: 600;">Falar pelo WhatsApp</a>
+            </li>
+          </ul>
+        </address>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2025 NexenIT. Todos os direitos reservados.</p>
+        <p class="footer-made-by">Feito por Gustavo</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script>
+    (function () {
+      const header = document.getElementById('header');
+      const navToggle = document.getElementById('nav-toggle');
+      const navMobile = document.getElementById('nav-mobile');
+      const backToTop = document.getElementById('back-to-top');
+
+      function onScroll() {
+        if (header) header.classList.toggle('scrolled', window.scrollY > 20);
+        if (backToTop) backToTop.classList.toggle('visible', window.scrollY > 400);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      if (navToggle && navMobile) {
+        const iconMenu = navToggle.querySelector('.icon-menu');
+        const iconClose = navToggle.querySelector('.icon-close');
+        navToggle.addEventListener('click', function () {
+          const open = navMobile.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', String(open));
+          document.body.style.overflow = open ? 'hidden' : '';
+          if (iconMenu && iconClose) {
+            iconMenu.style.display = open ? 'none' : '';
+            iconClose.style.display = open ? '' : 'none';
+          }
+        });
+        navMobile.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            navMobile.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+            if (iconMenu && iconClose) {
+              iconMenu.style.display = '';
+              iconClose.style.display = 'none';
+            }
+          });
+        });
+      }
+
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      // Botão 3D interativo — inclina seguindo o mouse
+      const waBtn = document.getElementById('wa3d-btn');
+      if (waBtn) {
+        const MAX_RX = 16;
+        const MAX_RY = 22;
+
+        function tilt(clientX, clientY) {
+          const rect = waBtn.getBoundingClientRect();
+          const px = (clientX - rect.left) / rect.width - 0.5;
+          const py = (clientY - rect.top) / rect.height - 0.5;
+          const ry = Math.max(-1, Math.min(1, px)) * MAX_RY;
+          const rx = -Math.max(-1, Math.min(1, py)) * MAX_RX;
+          waBtn.style.setProperty('--rx', rx.toFixed(2) + 'deg');
+          waBtn.style.setProperty('--ry', ry.toFixed(2) + 'deg');
+        }
+
+        function resetTilt() {
+          waBtn.style.setProperty('--rx', '0deg');
+          waBtn.style.setProperty('--ry', '0deg');
+        }
+
+        waBtn.addEventListener('mousemove', function (e) {
+          tilt(e.clientX, e.clientY);
+        });
+        waBtn.addEventListener('mouseleave', resetTilt);
+        waBtn.addEventListener('blur', resetTilt);
+        waBtn.addEventListener('touchmove', function (e) {
+          if (e.touches && e.touches[0]) tilt(e.touches[0].clientX, e.touches[0].clientY);
+        }, { passive: true });
+        waBtn.addEventListener('touchend', resetTilt);
+      }
+    })();
+  </script>
+</body>
+</html>

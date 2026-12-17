@@ -1,0 +1,22 @@
+{
+  "name": "SecureConnect - Segurança que Conecta",
+  "short_name": "SecureConnect",
+  "description": "Instalação de sistemas de segurança, CFTV, alarmes, cerca elétrica, controle de acesso, cabeamento estruturado, Wi-Fi corporativo e automação residencial.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "48x48",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
